@@ -36,8 +36,9 @@ There are 3 different programs in this repository:
   + **"Larson scanner"** (like a Cylon eye) with multiple "eyes"
   + **meteor** or raindrop effect   
   + **split meteor** effect either towards or away from center of the strip  
-<img src="https://github.com/KPRoche/BLE-Beetle-Belt/blob/master/images/split-in.gif"  width='300px' alt-text='inward split meteor animation'>  Split meteor effect -- inwards.  
-<img src="https://github.com/KPRoche/BLE-Beetle-Belt/blob/master/images/split-out.gif" width='300px' alt-text='outward split meTeor animation'>  Split meteor effect -- outwards.
+<img src="https://github.com/KPRoche/BLE-Beetle-Belt/blob/master/images/split-in.gif" width='300px' alt-text='inward split meteor animation'>   
+<img src="https://github.com/KPRoche/BLE-Beetle-Belt/blob/master/images/split-out.gif" width='300px' alt-text='outward split meTeor animation'> 
+
   + **double meteor** effect (criss-crossing the length of the strip)  
 <img src="https://github.com/KPRoche/BLE-Beetle-Belt/blob/master/images/double-meteor.gif"  alt-text='double meteor animation' width='300px'> Double meteor effect
   
