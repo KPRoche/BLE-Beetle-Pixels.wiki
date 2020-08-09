@@ -14,7 +14,7 @@ A super-extensive introduction to programming and using addressable LEDs, includ
 
 # Shopping
 
-* **Adafruit **[https://www.adafruit.com](https://www.adafruit.com) -- source for Flora wearable electronic components
+* **Adafruit** [https://www.adafruit.com](https://www.adafruit.com) -- source for Flora wearable electronic components
   * Flora products [https://www.adafruit.com/category/92](https://www.adafruit.com/category/92)
   * NeoPixel Brand products: [https://www.adafruit.com/category/168](https://www.adafruit.com/category/168)
     Note that any WS2812B addressable LED product is compatible with the NeoPixel code.
